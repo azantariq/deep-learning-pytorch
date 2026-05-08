@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Conda
+.env
+venv/
+pytorch-env/
+
+# Dataset
+data/
+
+# Model weights
+*.pth
+
+# VS Code / Cursor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
